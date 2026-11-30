@@ -160,7 +160,7 @@ Through this project, the following concepts were learned and implemented:
 
 ## Student Information
 
-**Name:** Rishav Jain  
+**Name:** Rishav Raj    
 **Course:** B.Tech Computer Science Engineering  
 **Institute:** Indian Institute of Information Technology (IIIT) Sonepat
 
